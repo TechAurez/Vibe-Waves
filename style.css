@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Orbitron", "Poppins", sans-serif;
+}
+
+body {
+  background: #0b001a; /* deep black-purple */
+  color: #f1f1f1;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.event-logo {
+  width: 200px;
+  border-radius: 1rem;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 15px #a020f0);
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #a020f0; /* neon purple */
+   text-shadow: 0 0 3px #ff00ff, 0 0 3px #00eaff; 
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #ff00ff;
+  margin-top: 8px;
+  /* text-shadow: 0 0 8px #ff00ff; */
+}
+
+/* Sections */
+main section {
+  background: rgba(40, 0, 60, 0.85);
+  padding: 20px;
+  margin: 30px auto;
+  border-radius: 12px;
+  max-width: 850px;
+  border: 2px solid #a020f0;
+  /* box-shadow: 0 0 12px #a020f0d4, 0 0 12px #00eaff; */
+}
+
+main h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: #ff00ff;
+  /* text-shadow: 0 0 5px #ff00ff, 0 0 10px #00eaff; */
+}
+
+ul {
+  list-style: square inside;
+  margin-top: 8px;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+/* Register Button */
+.register-btn {
+  display: block;
+  margin: 2rem auto;
+  background: linear-gradient(90deg, #500f78, #8e028e, #01717ce1);
+  color: #fff;
+  padding: 14px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+  text-shadow: 0 0 5px #000;
+  width: fit-content;
+}
+
+.register-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #ff00ff, 0 0 20px #00eaff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  color: #bbb;
+  font-size: 0.9rem;
+  text-shadow: 0 0 5px #a020f0;
+}
